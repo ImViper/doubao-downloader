@@ -8,6 +8,7 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+.worktrees/
 dist
 dist-ssr
 *.local
@@ -26,3 +27,8 @@ dist-ssr
 # chrome extention
 *.crx
 *.pem
+
+
+# Superpowers workspaces and generated docs (at any depth)
+**/superpowers/
+**/.superpowers/
